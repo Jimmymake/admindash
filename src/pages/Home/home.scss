@@ -1,0 +1,14 @@
+.home {
+  display: flex;
+  flex-direction: row;
+  .home_container {
+    flex: 6;
+    background-color: whitesmoke;
+    color: #616161;
+
+    .widgets{
+display: flex;
+
+    }
+  }
+}
